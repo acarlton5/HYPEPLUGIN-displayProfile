@@ -1,0 +1,21 @@
+{
+    "$schema": "https://github.com/AvengeMedia/DankMaterialShell/raw/refs/heads/master/PLUGINS/plugin-schema.json",
+    "id": "displayProfile",
+    "name": "Display Profile",
+    "description": "Switch between saved Hyprland display profiles from a keyboard-driven modal.",
+    "version": "0.1.1",
+    "author": "eienwolf",
+    "icon": "computer",
+    "type": "daemon",
+    "capabilities": [
+        "manage-displays"
+    ],
+    "component": "./DisplayProfileWidget.qml",
+    "settings": "./DisplayProfile.qml",
+    "requires_dms": ">=0.6.2",
+    "requires": [],
+    "permissions": [
+        "settings_read",
+        "settings_write"
+    ]
+}
