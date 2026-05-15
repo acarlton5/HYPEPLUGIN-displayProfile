@@ -9,7 +9,7 @@ PluginSettings {
 
     StyledText {
         anchors.verticalCenter: parent.verticalCenter
-        text: "Open, close or toggle the profile picker from a terminal or keybind:\n\ndms ipc call displayProfile toggle\ndms ipc call displayProfile open\ndms ipc call displayProfile close"
+        text: "Open, close or toggle the profile picker from a terminal or keybind:\n\nhype ipc call displayProfile toggle\nhype ipc call displayProfile open\nhype ipc call displayProfile close"
         font.pixelSize: Theme.fontSizeMedium
         color: Theme.primary
         width: parent.width

@@ -12,7 +12,7 @@ Singleton {
     property var profiles: []
 
     function setProfiles() {
-        Proc.runCommand("displayProfile:listProfiles", ["dms", "ipc", "call", "outputs", "listProfiles"], (output, exitCode) => {
+        Proc.runCommand("displayProfile:listProfiles", ["hype", "ipc", "call", "outputs", "listProfiles"], (output, exitCode) => {
             if (exitCode != 0) {
                 return;
             }
@@ -36,7 +36,7 @@ Singleton {
     }
 
     function applyProfile(profile: var): void {
-        Proc.runCommand("displayProfile:setProfile", ["dms", "ipc", "call", "outputs", "setProfile", profile.name], (output, exitCode) => {
+        Proc.runCommand("displayProfile:setProfile", ["hype", "ipc", "call", "outputs", "setProfile", profile.name], (output, exitCode) => {
             if (exitCode != 0) {
                 return;
             }

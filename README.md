@@ -12,9 +12,9 @@ A [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) plugin f
 - Registers 3 IPC commands:
 
 ```
-dms ipc call displayProfile toggle
-dms ipc call displayProfile open
-dms ipc call displayProfile close
+hype ipc call displayProfile toggle
+hype ipc call displayProfile open
+hype ipc call displayProfile close
 ```
 
 ## Installation
@@ -22,7 +22,7 @@ dms ipc call displayProfile close
 ### From Plugin Registry (Recommended)
 
 ```bash
-dms plugins install displayProfile
+hype plugins install displayProfile
 # or via the Plugins tab in DMS settings
 ```
 
@@ -39,13 +39,13 @@ cp -r displayProfile ~/.config/DankMaterialShell/plugins/
 Bind the toggle command to a key in your `hyprland.conf`:
 
 ```ini
-bind = $mod, P, exec, dms ipc call displayProfile toggle
+bind = $mod, P, exec, hype ipc call displayProfile toggle
 ```
 
 Or run it directly from a terminal:
 
 ```bash
-dms ipc call displayProfile open
+hype ipc call displayProfile open
 ```
 
 ## Requirements
